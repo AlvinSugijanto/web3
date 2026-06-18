@@ -1,0 +1,27 @@
+{
+  "name": "simple-storage-detector",
+  "version": "1.0.0",
+  "description": "CLI untuk deteksi storage",
+  "main": "src/index.js",
+  "bin": {
+    "storage-check": "./bin/cli.js"
+  },
+  "scripts": {
+    "start": "node bin/cli.js check",
+    "info": "node bin/cli.js info",
+    "setup": "node bin/cli.js setup",
+    "wallet": "node bin/cli.js wallet",
+    "node": "node bin/cli.js node start",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2",
+    "inquirer": "^8.2.6",
+    "fs-extra": "^11.1.1",
+    "ethers": "^6.8.0",
+    "crypto-js": "^4.1.1",
+    "node-cron": "^3.0.2",
+    "chokidar": "^3.5.3"
+  }
+}
